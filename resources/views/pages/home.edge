@@ -1,0 +1,137 @@
+@layout.app({ title: 'Home - Xanavox Official Store' })
+@slot('main')
+<main>
+    <section class="banner">
+        <input type="radio" name="slide" id="slide1" checked>
+        <input type="radio" name="slide" id="slide2">
+        <input type="radio" name="slide" id="slide3">
+
+        <div class="slides">
+            <div class="slide s1">
+                <img src="../../images/static/banner1.png" alt="Banner 1">
+                <div class="banner-text">
+                    <h2>New Collection</h2>
+                    <p>Shop the latest styles now</p>
+                </div>
+            </div>
+
+            <div class="slide">
+                <img src="../../images/static/banner2.png" alt="Banner 2">
+                <div class="banner-text">
+                    <h2>Limited Offer</h2>
+                    <p>Get 20% off today</p>
+                </div>
+            </div>
+
+            <div class="slide">
+                <img src="../../images/static/banner3.png" alt="Banner 3">
+                </div>
+            </div>
+        </div>
+
+        <div class="navigation">
+            <label for="slide1" class="bar"></label>
+            <label for="slide2" class="bar"></label>
+            <label for="slide3" class="bar"></label>
+        </div>
+    </section>
+    
+    <section class="showcase"  id="best-sellers">
+        <h2>Best Sellers</h2>
+        <div class="products">
+            <article class="product">
+                <a href=/"products">
+                    <img src="../../images/static/black_tee.png" alt="Best sellers 1">
+                    <h3>Boxy Fit T-shirt <br> Black</h3>
+                    <p>Rp 199.900</p>
+                </a>
+            </article>
+
+            <article class="product">
+                <a href="/products">
+                    <img src="../../images/static/006.png" alt="Best sellers 2">
+                    <h3>Boxy Fit T-shirt <br> Serenity</h3>
+                    <p>Rp 224.900</p>
+                </a>
+            </article>
+
+            <article class="product">
+                <a href="/products">
+                    <img src="../../images/static/black_hoodie.png" alt="Best sellers 3">
+                    <h3>Hoodie <br> Black</h3>
+                    <p>Rp 299.900</p>
+                </a>
+            </article>
+
+            <article class="product">
+                <a href="/products">
+                    <img src="../../images/static/002.png" alt="Best sellers 4">
+                    <h3>Boxy Fit T-shirt <br> Hometown</h3>
+                    <p>Rp 224.900</p>
+                </a>
+            </article>
+        </div>
+
+        <div class="view-more">
+            <a href="/products" class="view-more-link">View More</a>
+        </div>
+    </section>
+
+    <section class="promo-products">
+        <h2>Limited Offer</h2>
+        <p>Get up to 20% off selected items!</p>
+    </section>
+
+    <section class="showcase" id="new-arrivals">
+        <h2>New Arrivals</h2>
+        <div class="products">
+            <article class="product">
+                <a href="/products">
+                    <img src="../../images/static/000.png" alt="New arrivals 1">
+                    <h3>Boxy Fit T-Shirt<br>*</h3>
+                    <p>Rp 224.900</p>
+                </a>
+            </article>
+
+            <article class="product">
+                <a href="/products">
+                    <img src="../../images/static/001.png" alt="New arrivals 2">
+                    <h3>Boxy Fit T-shirt <br> Journey</h3>
+                    <p>Rp 224.900</p>
+                </a>
+            </article>
+
+            <article class="product">
+                <a href="/products">
+                    <img src="../../images/static/005.png" alt="New arrivals 3">
+                    <h3>Boxy Fit T-shirt <br> Desolation</h3>
+                    <p>Rp 224.900</p>
+                </a>
+            </article>
+
+            <article class="product">
+                <a href="/products">
+                    <img src="../../images/static/004.png" alt="New arrivals 4">
+                    <h3>Boxy Fit T-shirt <br> Paradise</h3>
+                    <p>Rp 224.900</p>
+                </a>
+            </article>
+        </div>
+
+        <div class="view-more">
+            <a href="/products" class="view-more-link">View More</a>
+        </div>
+    </section>
+    <section class="who-we-are">
+        <div class="who-container">
+            <h2>Who We Are</h2>
+            <p class="lead">
+            Xanavox is a modern clothing brand created for young souls who move with energy and creativity. 
+            We believe style is a way to express identity with boldness and without compromise.
+            </p>
+            <p class="tagline">Xanavox — Redefine Tomorrow.</p>
+        </div>
+    </section>
+</main>
+@endslot
+@end

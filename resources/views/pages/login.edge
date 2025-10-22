@@ -1,0 +1,28 @@
+@layout.app({ title: 'Login - Xanavox Official Store' })
+@slot('meta')
+@vite(['resources/css/login.css'])
+@endslot
+@slot('main')
+
+<section class="account">
+  <h2>Login</h2>
+
+  <form class="account-form" method="POST" action="/login">
+
+    <label for="email">Email</label>
+    <input type="email" id="email" name="email" required>
+
+    <label for="password">Password</label>
+    <input type="password" id="password" name="password" required>
+
+    <button type="submit" class="btn-primary">Sign In</button>
+
+    <div class="account-links">
+      <a href="/account">Create Account</a>
+      <a href="#">Forgot your password?</a>
+    </div>
+  </form>
+</section>
+  
+@endslot
+@end

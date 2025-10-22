@@ -1,0 +1,56 @@
+@layout.app({ title: 'Cart - Xanavox Official Store' })
+@slot('meta')
+@vite(['resources/css/cart.css'])
+@endslot
+@slot('main')
+
+<main>
+    <section class="cart">
+        <h2>Your cart is empty</h2>
+        <a href="/products" class="btn-primary">Continue Shopping</a>
+    </section>
+
+    <section class="showcase"  id="best-sellers">
+        <h2>Best Sellers</h2>
+        <div class="products">
+            <article class="product">
+                <a href="/products">
+                    <img src="../../images/static/black_tee.png">
+                    <h3>Boxy Fit T-shirt <br> Black</h3>
+                    <p>Rp 199.900</p>
+                </a>
+            </article>
+
+            <article class="product">
+                <a href="/products">
+                    <img src="../../images/static/006.png">
+                    <h3>Boxy Fit T-shirt <br> Serenity</h3>
+                    <p>Rp 224.900</p>
+                </a>
+            </article>
+
+            <article class="product">
+                <a href="/products">
+                    <img src="../../images/static/black_hoodie.png">
+                    <h3>Hoodie <br> Black</h3>
+                    <p>Rp 299.900</p>
+                </a>
+            </article>
+
+            <article class="product">
+                <a href="/products">
+                    <img src="../../images/static/002.png">
+                    <h3>Boxy Fit T-shirt <br> Hometown</h3>
+                    <p>Rp 224.900</p>
+                </a>
+            </article>
+        </div>
+
+        <div class="view-more">
+            <a href="/products" class="view-more-link">View More</a>
+        </div>
+    </section>
+</main>
+
+@endslot
+@end

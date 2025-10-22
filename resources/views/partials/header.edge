@@ -1,0 +1,35 @@
+<header>
+    <div class="logo">
+        <a href="/home">
+            <img src="../../images/static/xanavox_logo.jpg" alt="Xanavox Logo">
+        </a>
+    </div>
+
+    <div class="nav-right">
+        <nav>
+            <ul>
+                <li>
+                    <a href="/" class="{{ activePage === 'home' ? 'active' : '' }}">Home</a>
+                </li>
+                <li>
+                    <a href="/products" class="{{ activePage === 'products' ? 'active' : '' }}">Products</a>
+                </li>
+                <li>
+                    <a href="/contact" class="{{ activePage === 'contact' ? 'active' : '' }}">Contact</a>
+                </li>
+            </ul>
+        </nav>
+
+        <div class="extras">
+            <a href="#">
+                <img src="../../images/static/search.png" alt="Search" class="search-icon">
+            </a>
+            <a href="/cart" class="{{ activePage === 'cart' ? 'active' : '' }}">
+                <img src="../../images/static/cart.png" alt="Cart" class="cart-icon">
+            </a>
+            <a href="/account" class="{{ activePage === 'account' ? 'active' : '' }}">
+                <img src="../../images/static/user.png" alt="User" class="user-icon">
+            </a>
+        </div>
+    </div>
+</header>
