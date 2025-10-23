@@ -1,0 +1,28 @@
+.account.login-options {
+  max-width: 400px;      
+  margin: 80px auto;  
+  padding: 40px;         
+  background: rgba(255,255,255,0.1); 
+  backdrop-filter: blur(10px);   
+  border-radius: 15px;   
+  box-shadow: 0 4px 20px rgba(0,0,0,0.1);
+  text-align: center;    
+}
+ 
+.account.login-options h2 {
+  text-align: center; 
+  margin-bottom: 30px; 
+  font-size: 1.8rem;  
+  color: #333;  
+}
+
+.account.login-options form {
+  margin-bottom: 15px;
+}
+
+.btn-login-option {
+  width: 100%;   
+  padding: 12px 20px;     
+  font-size: 1.1rem;  
+  font-weight: 500;  
+}

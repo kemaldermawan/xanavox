@@ -1,0 +1,26 @@
+@layout.auth({ title: 'Seller Dashboard - Xanavox Official Store' })
+@slot('meta')
+@vite(['resources/css/seller.css'])
+@endslot
+@slot('main')
+
+<main>
+    <section class="seller-dashboard container"> 
+        <h1>Seller Dashboard</h1>
+        <p>Welcome!</p> 
+        <div class="seller-product-list">
+            <h2>Your Products</h2>
+            <p>Product list will appear here.</p>
+            <a href="/seller/products/create" class="btn-primary">Add New Product</a> 
+        </div>
+
+        <div class="seller-wishlist-view">
+            <h2>Customer Wishlists</h2>
+            <p>Wishlist overview will appear here.</p>
+        </div>
+        
+    </section>
+</main>
+
+@endslot
+@end
